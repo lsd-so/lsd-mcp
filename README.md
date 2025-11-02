@@ -2,6 +2,10 @@
 
 ![Image displaying MCP](/media/explanation.jpg)
 
+<a href="https://glama.ai/mcp/servers/@lsd-so/lsd-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@lsd-so/lsd-mcp/badge" alt="LSD Server MCP server" />
+</a>
+
 Immediately gather an aggregation of high quality info directly from a website just by giving LSD the link via Claude MCP.
 
 You will see Claude connect to the internet and:
